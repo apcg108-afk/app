@@ -234,15 +234,13 @@ metadata:
 
 test_plan:
   current_focus:
-    - "Photo Upload API"
-    - "Photo Gallery API"
-    - "Photo Download API"
     - "Photo Upload Interface"
     - "Photo Gallery Display"
     - "Photo Download Feature"
   stuck_tasks: []
-  test_all: true
+  test_all: false
   test_priority: "high_first"
+  backend_testing_complete: true
 
 agent_communication:
   - agent: "main"
