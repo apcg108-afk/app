@@ -110,13 +110,21 @@ function App() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 to-red-50">
       {/* Header */}
-      <header className="bg-gradient-to-r from-blue-800 to-red-700 text-white shadow-lg">
+      <header className="bg-white shadow-lg border-b-4 border-red-600">
         <div className="container mx-auto px-4 py-6">
           <div className="flex flex-col md:flex-row items-center justify-between">
             <div className="text-center md:text-left mb-4 md:mb-0">
-              <h1 className="text-3xl md:text-4xl font-bold mb-2">FNSI</h1>
-              <h2 className="text-xl md:text-2xl font-semibold text-blue-100">Congreso 56</h2>
-              <p className="text-blue-200 mt-1">Comparte tus momentos especiales</p>
+              <div className="flex items-center justify-center md:justify-start mb-2">
+                <div className="bg-red-600 text-white px-4 py-2 rounded-lg mr-4">
+                  <span className="text-2xl font-bold">FNSI</span>
+                </div>
+                <div>
+                  <h1 className="text-2xl md:text-3xl font-bold text-gray-800">Federación Nacional</h1>
+                  <h2 className="text-lg md:text-xl text-gray-600">de Sindicatos Independientes</h2>
+                </div>
+              </div>
+              <h3 className="text-xl md:text-2xl font-semibold text-red-600 mb-1">Congreso 56</h3>
+              <p className="text-gray-600">Comparte tus momentos especiales</p>
             </div>
             <div className="flex flex-col sm:flex-row gap-4">
               <button
