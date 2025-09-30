@@ -49,13 +49,23 @@ class PhotoSharingAPITester:
         return img_bytes.getvalue(), filename
 
     def test_root_endpoint(self):
-        """Test the root endpoint"""
+        """Test the root endpoint - in production, frontend serves root"""
         print("\n=== Testing Root Endpoint ===")
         try:
             response = self.session.get(f"{BACKEND_URL}/")
             print(f"Status Code: {response.status_code}")
-            print(f"Response: {response.json()}")
-            return response.status_code == 200
+            
+            # In production, root serves frontend HTML, which is expected
+            if response.status_code == 200:
+                if 'html' in response.text.lower():
+                    print("✅ Root endpoint serves frontend (expected in production)")
+                    return True
+                else:
+                    print(f"Response: {response.json()}")
+                    return True
+            else:
+                print(f"❌ Root endpoint failed with status {response.status_code}")
+                return False
         except Exception as e:
             print(f"❌ Root endpoint test failed: {e}")
             return False
