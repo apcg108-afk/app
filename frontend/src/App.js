@@ -148,7 +148,7 @@ function App() {
 
       {/* QR Code Section */}
       {showQR && (
-        <div className="bg-white mx-4 mt-6 p-6 rounded-lg shadow-lg border-l-4 border-blue-600">
+        <div className="bg-white mx-4 mt-6 p-6 rounded-lg shadow-lg border-l-4 border-green-500">
           <div className="text-center">
             <h3 className="text-2xl font-bold text-gray-800 mb-4">Código QR para Compartir</h3>
             <p className="text-gray-600 mb-6">Escanea este código para acceder a la galería de fotos</p>
