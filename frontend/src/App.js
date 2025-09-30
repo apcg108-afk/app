@@ -274,9 +274,11 @@ function App() {
         <div className="container mx-auto px-4 text-center">
           <div className="mb-4">
             <div className="flex items-center justify-center mb-3">
-              <div className="bg-red-600 text-white px-3 py-1 rounded mr-3">
-                <span className="text-lg font-bold">FNSI</span>
-              </div>
+              <img 
+                src="/fnsi-logo.png" 
+                alt="FNSI Logo" 
+                className="h-8 w-auto mr-3"
+              />
               <h3 className="text-xl font-bold">Federación Nacional de Sindicatos Independientes</h3>
             </div>
             <p className="text-gray-300">Congreso 56 - Compartiendo momentos especiales</p>
