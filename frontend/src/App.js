@@ -129,7 +129,7 @@ function App() {
             <div className="flex flex-col sm:flex-row gap-4">
               <button
                 onClick={() => setShowQR(!showQR)}
-                className="bg-white text-blue-800 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition-colors shadow-md"
+                className="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors shadow-md"
               >
                 {showQR ? 'Ocultar QR' : 'Mostrar QR'}
               </button>
