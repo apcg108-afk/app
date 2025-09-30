@@ -108,7 +108,7 @@ function App() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 to-red-50">
+    <div className="min-h-screen bg-gray-50">
       {/* Header */}
       <header className="bg-white shadow-lg border-b-4 border-red-600">
         <div className="container mx-auto px-4 py-6">
