@@ -151,13 +151,15 @@ function App() {
             <h3 className="text-2xl font-bold text-gray-800 mb-4">Código QR para Compartir</h3>
             <p className="text-gray-600 mb-6">Escanea este código para acceder a la galería de fotos</p>
             <div className="flex justify-center">
-              <img 
-                src={qrUrl} 
-                alt="QR Code" 
-                className="border-4 border-gray-200 rounded-lg shadow-md"
-              />
+              <div className="bg-white p-4 rounded-lg shadow-md border">
+                <img 
+                  src={qrUrl} 
+                  alt="QR Code" 
+                  className="border-4 border-gray-100 rounded-lg"
+                />
+              </div>
             </div>
-            <p className="text-sm text-gray-500 mt-4 break-all">{currentUrl}</p>
+            <p className="text-sm text-gray-500 mt-4 break-all max-w-lg mx-auto">{currentUrl}</p>
           </div>
         </div>
       )}
