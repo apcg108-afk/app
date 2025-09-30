@@ -219,7 +219,7 @@ function App() {
         <div className="flex items-center justify-between mb-8">
           <h3 className="text-3xl font-bold text-gray-800">Galería de Fotos</h3>
           <div className="text-gray-600">
-            <span className="bg-blue-100 text-blue-800 px-3 py-1 rounded-full font-semibold">
+            <span className="bg-red-100 text-red-800 px-3 py-1 rounded-full font-semibold">
               {photos.length} fotos compartidas
             </span>
           </div>
