@@ -206,7 +206,7 @@ function App() {
             <button
               type="submit"
               disabled={uploading}
-              className="w-full bg-gradient-to-r from-blue-600 to-red-600 text-white py-3 px-6 rounded-lg font-semibold hover:from-blue-700 hover:to-red-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+              className="w-full bg-blue-600 text-white py-3 px-6 rounded-lg font-semibold hover:bg-blue-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
             >
               {uploading ? 'Subiendo...' : 'Subir Foto'}
             </button>
