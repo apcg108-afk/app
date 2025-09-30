@@ -256,7 +256,7 @@ function App() {
                   </div>
                   <button
                     onClick={() => handleDownload(photo.filename, photo.original_name)}
-                    className="w-full bg-gradient-to-r from-green-500 to-blue-600 text-white py-2 px-4 rounded-lg font-semibold hover:from-green-600 hover:to-blue-700 transition-colors"
+                    className="w-full bg-blue-600 text-white py-2 px-4 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
                   >
                     Descargar Foto
                   </button>
