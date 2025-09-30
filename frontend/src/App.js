@@ -168,7 +168,7 @@ function App() {
 
       {/* Upload Form */}
       {showUploadForm && (
-        <div className="bg-white mx-4 mt-6 p-6 rounded-lg shadow-lg border-l-4 border-red-600">
+        <div className="bg-white mx-4 mt-6 p-6 rounded-lg shadow-lg border-l-4 border-green-500">
           <h3 className="text-2xl font-bold text-gray-800 mb-6">Subir Nueva Foto</h3>
           <form onSubmit={handleSubmit} className="space-y-4">
             <div>
