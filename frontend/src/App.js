@@ -271,8 +271,14 @@ function App() {
       <footer className="bg-gray-800 text-white py-8 mt-12">
         <div className="container mx-auto px-4 text-center">
           <div className="mb-4">
-            <h3 className="text-xl font-bold mb-2">Federación Nacional de Sindicatos Independientes</h3>
+            <div className="flex items-center justify-center mb-3">
+              <div className="bg-red-600 text-white px-3 py-1 rounded mr-3">
+                <span className="text-lg font-bold">FNSI</span>
+              </div>
+              <h3 className="text-xl font-bold">Federación Nacional de Sindicatos Independientes</h3>
+            </div>
             <p className="text-gray-300">Congreso 56 - Compartiendo momentos especiales</p>
+            <p className="text-gray-400 text-sm mt-2">El estudio, el mejoramiento y la defensa de los derechos de los trabajadores y sus familias</p>
           </div>
           <div className="text-gray-400 text-sm">
             <p>© 2024 FNSI. Todos los derechos reservados.</p>
